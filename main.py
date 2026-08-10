@@ -6,6 +6,14 @@ app = flask.Flask(__name__)
 def index():
     return flask.render_template('index.html')
 
+@app.route('/login')
+def login():
+    return flask.render_template('login.html')
+
+@app.route('/register')
+def register():
+    return flask.render_template('registration.html')
+
 
 if __name__ == '__main__':
     app.run(debug=True)
